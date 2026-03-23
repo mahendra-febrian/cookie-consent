@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+/* || VARIABLES */
+:root {
+  /* COLORS */
+  --COL: #1e1e1e;
+}
+
+/* || GENERAL STYLES */
+body {
+  border-radius: 1rem;
+  border: 2px solid black;
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  height: 100vh;
+  margin: 3px;
+}
+
+/* || MAIN STYLES */
+.cookie-consent {
+  background: black;
+  border-radius: 0.75rem;
+  bottom: 0;
+  color: white;
+  margin: 1rem;
+  padding: 1rem;
+  position: fixed;
+  right: 0;
+  width: 11.5rem;
+  height: 13.5rem;
+}
+
+.cookie-consent__icon {
+  font-size: 3rem;
+  margin: 0;
+  margin-bottom: 3rem;
+  padding: 0;
+}
+
+.cookie-consent__btn {
+  border: none;
+  font-family: inherit;
+  font-optical-sizing: inherit;
+  font-weight: inherit;
+  font-style: inherit;
+}
+
+.cookie-consent__close-btn {
+  background: transparent;
+  color: white;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.cookie-consent__confirm-btn {
+  height: 2.5rem;
+  width: 100%;
+  border-radius: 0.5rem;
+}
